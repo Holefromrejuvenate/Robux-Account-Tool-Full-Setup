@@ -6,18 +6,17 @@ Robux Account Tool — Windows setup and configuration · Premium workspace · Z
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Robux Account Tool Full** for Windows.
+> **This is the download page.** Use the link below to get **Robux Account Tool Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[ckyqpvghvin.agikol.xyz](https://ckyqpvghvin.agikol.xyz/)** |
-| **Full URL** | `https://ckyqpvghvin.agikol.xyz/` |
+| **Direct link** | **[Download](https://ckyqpvghvin.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[ckyqpvghvin.agikol.xyz](https://ckyqpvghvin.agikol.xyz/)** in your browser
+1. Open **[Download](https://ckyqpvghvin.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
